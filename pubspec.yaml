@@ -1,0 +1,55 @@
+name: ecommerce_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+
+dependencies:
+  cached_network_image:
+  carousel_slider_plus:
+  flutter:
+    sdk: flutter
+  flutter_screenutil:
+  dio: ^5.9.2
+  equatable: ^2.0.8
+  shared_preferences: ^2.5.5
+  bloc: ^9.2.0
+  flutter_bloc: ^9.1.1
+  pretty_dio_logger: ^1.4.0
+  loader_overlay: ^5.0.0
+  get_it: ^8.0.2
+  injectable: ^2.7.1+4
+  flutter_slidable:
+  auto_size_text:
+  colornames:
+  flutter_svg:
+  flutter_native_splash:
+  readmore:
+  smooth_page_indicator:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints:
+  injectable_generator: ^2.12.1
+  build_runner: ^2.13.1
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/svg_images/
+
+
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-.ttf
